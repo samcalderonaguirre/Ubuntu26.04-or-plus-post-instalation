@@ -24,8 +24,8 @@ Conjunto modular e idempotente de scripts en Bash para automatizar la post-insta
 ### 1. Clonar y validar sintaxis
 
 ```bash
-git clone <URL-DE-TU-REPO>.git
-cd <CARPETA-DEL-REPO>
+git clone https://github.com/samcalderonaguirre/Ubuntu26.04-or-plus-post-instalation.git
+cd Ubuntu26.04-or-plus-post-instalation
 chmod +x *.sh
 bash -n *.sh
 ```
